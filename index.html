@@ -4,20 +4,44 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Appventurist</title>
-<meta name="description" content="Oyunlar, uygulamalar ve web siteleri yapan küçük bir atölye.">
+<meta name="description" content="Oyunlar, telefon uygulamaları ve web siteleri yapan küçük bir uygulama atölyesi.">
+<link rel="canonical" href="https://www.appventurist.com/">
+<meta property="og:url" content="https://www.appventurist.com/">
+<meta property="og:title" content="Appventurist">
+<meta property="og:description" content="Oyunlar, telefon uygulamaları ve web siteleri yapan küçük bir uygulama atölyesi.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.appventurist.com/resim/paylasim.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ddff4a">
 <link rel="icon" href="/yildiz.svg" type="image/svg+xml">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@600&family=Shrikhand&display=swap">
+<link rel="stylesheet" href="/yazi/yazi.css">
 <style>
-body{margin:0;min-height:100vh;box-sizing:border-box;padding:24px 0;background:#ddff4a;color:#2c0f33;font:600 18px/1.5 Figtree,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;overflow-x:hidden}
-img{width:clamp(220px,34vw,440px);display:block;margin-bottom:-2vw}
-h1{margin:0;font:400 14vw/1 Shrikhand,serif;letter-spacing:-.02em}
-p{margin:20px 18px 0}a{color:inherit;display:inline-block;padding:8px}
+body{margin:0}
+a{color:inherit}a:hover{opacity:.75}
+.kos{animation:kos 1.1s cubic-bezier(.2,.9,.3,1.1) both}@keyframes kos{from{translate:-110vw 40px;rotate:-14deg}}
+.y{transition:rotate .35s,translate .35s}.p:hover .y{rotate:-6deg;translate:0 -10px}
+.row{transition:background-color .2s}.row:hover{background:#ddff4a}.row:hover .ok{translate:10px 0}.ok{transition:translate .2s}
+a:focus-visible{outline:4px solid #9b4bf6;outline-offset:4px}
+@media(max-width:760px){.sm{display:none!important}.pn{margin-top:0!important}}
+@media(prefers-reduced-motion:reduce){.kos{animation:none}.y,.ok,.row{transition:none}}
 </style>
 </head>
 <body>
-<img src="/yildiz.svg" alt="">
-<h1>appventurist</h1>
-<p>Site yolda.</p>
-<p><a href="mailto:info@appventurist.com">info@appventurist.com</a> <a href="/hayirli-isler/gizlilik/">Hayırlı İşler gizlilik</a> <a href="/hayirli-isler/privacy/" lang="en">Privacy</a></p>
+<div id="ust" style="background:#fff6e6;color:#2c0f33;font-family:Figtree,sans-serif;overflow-x:clip">
+<section style="background:#ddff4a;padding-bottom:64px"><header style="position:relative;z-index:3;padding:20px max(6vw,20px);display:flex;justify-content:space-between;align-items:center;gap:16px"><a href="#ust" aria-label="Appventurist ana sayfa" style="font:400 28px/1 Shrikhand,serif;padding:8px 0;text-decoration:none">av</a><nav style="display:flex;gap:26px;font-size:17px;font-weight:600"><a href="#nedir" style="padding:10px 0;text-decoration:none">Nedir?</a><a href="/projeler/" style="padding:10px 0;text-decoration:none">Projeler</a><a href="mailto:info@appventurist.com" style="padding:10px 0;text-decoration:none">Yaz bana</a></nav></header>
+<img class="kos" src="/yildiz.svg" alt="Koşan yıldız" style="display:block;width:clamp(230px,38vw,500px);margin:0 auto -2.8vw;position:relative;z-index:1">
+<h1 style="margin:0;text-align:center;white-space:nowrap;font:400 13.6vw/1 Shrikhand,serif;letter-spacing:-.015em">appventurist</h1>
+<p style="margin:22px auto 0;padding:0 20px;text-align:center;font-size:clamp(20px,2.2vw,28px);line-height:1.35;max-width:30ch;font-weight:600">Aklıma takılan fikri alır, çalışan bir uygulamaya kadar koştururum.</p></section>
+<section id="nedir" style="padding:104px max(6vw,20px) 96px;display:flex;flex-wrap:wrap;gap:36px 72px;align-items:flex-end">
+<h2 style="flex:1.5 1 480px;min-width:0;margin:0;font:400 clamp(46px,7.4vw,98px)/1.02 Shrikhand,serif;letter-spacing:-.015em">Küçük bir uygulama atölyesi</h2>
+<div style="flex:1 1 320px;min-width:0;font-size:20px;line-height:1.55"><p style="margin:0 0 16px">Oyunlar, telefon uygulamaları ve web siteleri burada yapılıyor.</p><p style="margin:0">Adı “app” ile “adventurist”in karışımı. Her iş bir macera gibi başlıyor: fikir bulunuyor, deneniyor, olmayan bırakılıyor, olan yayına kadar koşuyor.</p></div></section>
+<section aria-label="Neler yapılıyor" style="padding:0 max(6vw,20px) 112px"><div style="display:flex;flex-wrap:wrap;align-items:flex-start;gap:20px">
+<article class="p pn" style="flex:1 1 300px;min-width:0;background:#ff9a1f;color:#2c0f33;padding:36px 32px 40px;box-sizing:border-box;margin-top:0px"><img class="y" src="/resim/oyun.svg" alt="" style="display:block;width:100%;max-width:330px;margin:0 auto 18px"><h3 style="margin:0 0 10px;font:400 clamp(44px,4.8vw,62px)/1 Shrikhand,serif;letter-spacing:-.015em">Oyun</h3><p style="margin:0;font-size:19px;line-height:1.5;max-width:30ch">Dükkân açtıran, taksi durağı işleten, kâğıt oynatan oyunlar.</p></article><article class="p pn" style="flex:1 1 300px;min-width:0;background:#7a2fd6;color:#fff6e6;padding:36px 32px 40px;box-sizing:border-box;margin-top:56px"><img class="y" src="/resim/gunluk-hayat.svg" alt="" style="display:block;width:100%;max-width:330px;margin:0 auto 18px"><h3 style="margin:0 0 10px;font:400 clamp(44px,4.8vw,62px)/1 Shrikhand,serif;letter-spacing:-.015em">Günlük hayat</h3><p style="margin:0;font-size:19px;line-height:1.5;max-width:30ch">Yeni biriyle tanışırken ya da zor bir günde yanında duran uygulamalar.</p></article><article class="p pn" style="flex:1 1 300px;min-width:0;background:#cdb0ff;color:#2c0f33;padding:36px 32px 40px;box-sizing:border-box;margin-top:112px"><img class="y" src="/resim/kesif.svg" alt="" style="display:block;width:100%;max-width:330px;margin:0 auto 18px"><h3 style="margin:0 0 10px;font:400 clamp(44px,4.8vw,62px)/1 Shrikhand,serif;letter-spacing:-.015em">Keşif</h3><p style="margin:0;font-size:19px;line-height:1.5;max-width:30ch">Tarihi ve coğrafyayı gezilebilir hâle getiren siteler.</p></article></div></section>
+<section style="position:relative;background:#2c0f33;color:#fff6e6;padding:112px max(6vw,20px) 120px;overflow:hidden">
+<img class="sm" src="/yildiz.svg" alt="" style="position:absolute;right:-7vw;bottom:-5vw;width:40vw;rotate:-12deg">
+<h2 style="position:relative;margin:0;color:#ddff4a;font:400 clamp(46px,7.4vw,98px)/1.08 Shrikhand,serif;letter-spacing:-.015em">Fikirler <span style="position:relative;white-space:nowrap;color:#fff6e6">defterde<svg aria-hidden="true" viewBox="0 0 600 60" preserveAspectRatio="none" style="position:absolute;left:-2%;top:48%;width:104%;height:22%"><path d="M8 38C90 10 120 52 200 26s90 26 170 3 90 23 222-11" fill="none" stroke="#9b4bf6" stroke-width="13" stroke-linecap="round"/></svg></span><br>kalmasın diye</h2>
+<p style="position:relative;margin:32px 0 0;font-size:clamp(20px,2vw,25px);line-height:1.5;max-width:30ch">Her iş başka bir merakla başladı. Burası hepsinin evi.</p></section>
+<section style="background:#ddff4a;padding:88px max(6vw,20px) 80px"><a class="p" href="/projeler/" style="display:flex;flex-wrap:wrap;align-items:center;gap:20px 44px;text-decoration:none"><span style="font:400 clamp(54px,10vw,132px)/1 Shrikhand,serif;letter-spacing:-.015em">Projeler</span><svg class="ok" aria-hidden="true" viewBox="0 0 200 120" style="width:clamp(80px,11vw,150px);flex:none"><path d="M10 66C60 48 110 74 178 58M130 16c12 22 26 34 50 42-26 10-40 24-48 50" fill="none" stroke="#2c0f33" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<p style="margin:26px 0 0;font-size:21px;line-height:1.5;max-width:44ch">Altı iş, her birinin fikri ve nasıl yapıldığı. Aklında bir fikir varsa <a href="mailto:info@appventurist.com" style="font-weight:700">bana yaz</a>.</p></section><footer style="background:#2c0f33;color:#fff6e6;padding:30px max(6vw,20px);display:flex;flex-wrap:wrap;gap:8px 32px;align-items:center;justify-content:space-between;font-size:17px"><a href="mailto:info@appventurist.com" style="padding:10px 0;text-decoration:none;font-weight:700">info@appventurist.com</a><span style="display:flex;gap:24px"><a href="/hayirli-isler/gizlilik/" style="padding:10px 0">Gizlilik</a><a href="/hayirli-isler/privacy/" lang="en" style="padding:10px 0">Privacy</a></span></footer></div>
 </body>
 </html>
